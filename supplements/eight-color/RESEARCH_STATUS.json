@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-09",
+  "general_conjecture": "R_k(D5)=4k",
+  "general_status": "unproved",
+  "new_upper_bound": {"f(3,5)": 28},
+  "proof_type": "Eight-vertex finite graph classification plus combinatorial proof, pending independent review",
+  "eight_color_interval": [32, 33],
+  "remaining_sufficient_condition": "f(4,4)<=29; any hypothetical B29 example has only fork-colored atoms",
+  "local_nine_search": {
+    "scope": "One fork-avoiding nine-dimensional lower cube and inherited necessary constraints only",
+    "status": "stopped without a decision",
+    "last_logged_iterations": 3600,
+    "last_logged_added_clauses": 20489854,
+    "result_used_in_proof": false
+  }
+}

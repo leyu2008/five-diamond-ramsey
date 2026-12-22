@@ -1,0 +1,4 @@
+edges checked min_dense at_most_16 at_least_8_safe matching_ok
+12 688313 8 421 114 10
+13 667964 16 1 1 1
+14 966416 26 0 0 0
